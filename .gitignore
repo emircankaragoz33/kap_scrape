@@ -1,0 +1,10 @@
+# Ignore everything by default
+*
+
+# Allow the working scripts and metadata
+!.gitignore
+!README.md
+!collect_disclosures.py
+!download_via_proxy.py
+!test_template_10.py
+!disclosures.json
